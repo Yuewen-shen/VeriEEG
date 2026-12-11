@@ -1,0 +1,3 @@
+# The verification core needs nothing else: no torch, no mne, no API client. It operates on
+# EvidenceObjects and Claims, whichever way those were produced.
+numpy>=1.24
